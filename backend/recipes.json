@@ -1,0 +1,519 @@
+{
+  "ingredients": [
+    {"id": 1, "name": "apple", "is_pantry_staple": false},
+    {"id": 2, "name": "arborio rice", "is_pantry_staple": false},
+    {"id": 3, "name": "avocado", "is_pantry_staple": false},
+    {"id": 4, "name": "bacon", "is_pantry_staple": false},
+    {"id": 5, "name": "banana", "is_pantry_staple": false},
+    {"id": 6, "name": "bell pepper", "is_pantry_staple": false},
+    {"id": 7, "name": "berries", "is_pantry_staple": false},
+    {"id": 8, "name": "black beans", "is_pantry_staple": false},
+    {"id": 9, "name": "bread", "is_pantry_staple": false},
+    {"id": 10, "name": "broccoli", "is_pantry_staple": false},
+    {"id": 11, "name": "canned tomatoes", "is_pantry_staple": false},
+    {"id": 12, "name": "canned tuna", "is_pantry_staple": false},
+    {"id": 13, "name": "carrot", "is_pantry_staple": false},
+    {"id": 14, "name": "celery", "is_pantry_staple": false},
+    {"id": 15, "name": "cheese", "is_pantry_staple": false},
+    {"id": 16, "name": "cherry tomatoes", "is_pantry_staple": false},
+    {"id": 17, "name": "chicken breast", "is_pantry_staple": false},
+    {"id": 18, "name": "chicken broth", "is_pantry_staple": false},
+    {"id": 19, "name": "chicken thighs", "is_pantry_staple": false},
+    {"id": 20, "name": "chickpeas", "is_pantry_staple": false},
+    {"id": 21, "name": "chocolate chips", "is_pantry_staple": false},
+    {"id": 22, "name": "cilantro", "is_pantry_staple": false},
+    {"id": 23, "name": "coconut milk", "is_pantry_staple": false},
+    {"id": 24, "name": "corn tortillas", "is_pantry_staple": false},
+    {"id": 25, "name": "cream cheese", "is_pantry_staple": false},
+    {"id": 26, "name": "croutons", "is_pantry_staple": false},
+    {"id": 27, "name": "cucumber", "is_pantry_staple": false},
+    {"id": 28, "name": "egg noodles", "is_pantry_staple": false},
+    {"id": 29, "name": "feta cheese", "is_pantry_staple": false},
+    {"id": 30, "name": "fresh basil", "is_pantry_staple": false},
+    {"id": 31, "name": "frozen peas", "is_pantry_staple": false},
+    {"id": 32, "name": "ginger", "is_pantry_staple": false},
+    {"id": 33, "name": "ground beef", "is_pantry_staple": false},
+    {"id": 34, "name": "heavy cream", "is_pantry_staple": false},
+    {"id": 35, "name": "kidney beans", "is_pantry_staple": false},
+    {"id": 36, "name": "lentils", "is_pantry_staple": false},
+    {"id": 37, "name": "lettuce", "is_pantry_staple": false},
+    {"id": 38, "name": "lime juice", "is_pantry_staple": false},
+    {"id": 39, "name": "mozzarella", "is_pantry_staple": false},
+    {"id": 40, "name": "mushrooms", "is_pantry_staple": false},
+    {"id": 41, "name": "olives", "is_pantry_staple": false},
+    {"id": 42, "name": "orange", "is_pantry_staple": false},
+    {"id": 43, "name": "parmesan cheese", "is_pantry_staple": false},
+    {"id": 44, "name": "peanut butter", "is_pantry_staple": false},
+    {"id": 45, "name": "pine nuts", "is_pantry_staple": false},
+    {"id": 46, "name": "pizza dough", "is_pantry_staple": false},
+    {"id": 47, "name": "potato", "is_pantry_staple": false},
+    {"id": 48, "name": "rolled oats", "is_pantry_staple": false},
+    {"id": 49, "name": "romaine lettuce", "is_pantry_staple": false},
+    {"id": 50, "name": "salmon fillet", "is_pantry_staple": false},
+    {"id": 51, "name": "spinach", "is_pantry_staple": false},
+    {"id": 52, "name": "sweet potato", "is_pantry_staple": false},
+    {"id": 53, "name": "tahini", "is_pantry_staple": false},
+    {"id": 54, "name": "tofu", "is_pantry_staple": false},
+    {"id": 55, "name": "tomato", "is_pantry_staple": false},
+    {"id": 56, "name": "tortilla", "is_pantry_staple": false},
+    {"id": 57, "name": "vegetable broth", "is_pantry_staple": false},
+    {"id": 58, "name": "zucchini", "is_pantry_staple": false},
+    {"id": 59, "name": "dill", "is_pantry_staple": false},
+    {"id": 60, "name": "curry powder", "is_pantry_staple": false},
+    {"id": 61, "name": "balsamic vinegar", "is_pantry_staple": false},
+    {"id": 62, "name": "vanilla ice cream", "is_pantry_staple": false},
+    {"id": 63, "name": "chives", "is_pantry_staple": false},
+    {"id": 64, "name": "sour cream", "is_pantry_staple": false},
+    {"id": 65, "name": "parsley", "is_pantry_staple": false},
+    {"id": 66, "name": "red pepper flakes", "is_pantry_staple": false},
+    {"id": 67, "name": "nutritional yeast", "is_pantry_staple": false},
+    {"id": 68, "name": "white wine", "is_pantry_staple": false},
+    {"id": 69, "name": "anchovy paste", "is_pantry_staple": false},
+    {"id": 70, "name": "dried oregano", "is_pantry_staple": true},
+    {"id": 71, "name": "dried thyme", "is_pantry_staple": true},
+    {"id": 72, "name": "garlic powder", "is_pantry_staple": true},
+    {"id": 73, "name": "onion powder", "is_pantry_staple": true}
+  ],
+  "recipes": [
+    {
+      "id": 1, "name": "Classic Tomato Pasta", "category": "dinner", "vegetarian": true, "vegan": true,
+      "prep_time": "20 minutes", "servings": 4,
+      "instructions": "1. Cook pasta according to package directions. 2. Meanwhile, heat olive oil in a pan and sauté minced garlic. 3. Add canned tomatoes, salt, and pepper. Simmer 10 minutes. 4. Toss with cooked pasta. 5. Garnish with fresh basil if available.",
+      "ingredients": [
+        {"name": "pasta", "required": true}, {"name": "canned tomatoes", "required": true}, {"name": "garlic", "required": true}, {"name": "olive oil", "required": true}, {"name": "fresh basil", "required": false}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}
+      ]
+    },
+    {
+      "id": 2, "name": "Simple Omelette", "category": "breakfast", "vegetarian": true, "vegan": false,
+      "prep_time": "10 minutes", "servings": 1,
+      "instructions": "1. Beat eggs with salt and pepper. 2. Melt butter in a non-stick pan over medium heat. 3. Pour in eggs and cook until edges set. 4. Add fillings (cheese, diced peppers, onions) if desired. 5. Fold omelette in half and serve.",
+      "ingredients": [
+        {"name": "eggs", "required": true}, {"name": "butter", "required": true}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}, {"name": "cheese", "required": false}, {"name": "bell pepper", "required": false}, {"name": "onion", "required": false}
+      ]
+    },
+    {
+      "id": 3, "name": "Chicken Stir Fry", "category": "dinner", "vegetarian": false, "vegan": false,
+      "prep_time": "25 minutes", "servings": 4,
+      "instructions": "1. Cube chicken breast. 2. Heat oil in a wok or large pan. 3. Cook chicken until golden. 4. Add garlic and any vegetables. 5. Add soy sauce and stir fry 3-4 minutes. 6. Serve over rice.",
+      "ingredients": [
+        {"name": "chicken breast", "required": true}, {"name": "soy sauce", "required": true}, {"name": "vegetable oil", "required": true}, {"name": "garlic", "required": true}, {"name": "broccoli", "required": false}, {"name": "bell pepper", "required": false}, {"name": "carrot", "required": false}, {"name": "onion", "required": false}, {"name": "rice", "required": true}
+      ]
+    },
+    {
+      "id": 4, "name": "Guacamole", "category": "appetizer", "vegetarian": true, "vegan": true,
+      "prep_time": "10 minutes", "servings": 4,
+      "instructions": "1. Mash avocados in a bowl. 2. Mix in lime juice, diced onion, and salt. 3. Add diced tomato and cilantro if available. 4. Serve with tortilla chips.",
+      "ingredients": [
+        {"name": "avocado", "required": true}, {"name": "lime juice", "required": true}, {"name": "onion", "required": true}, {"name": "tomato", "required": false}, {"name": "cilantro", "required": false}, {"name": "salt", "required": true}
+      ]
+    },
+    {
+      "id": 5, "name": "Banana Pancakes", "category": "breakfast", "vegetarian": true, "vegan": false,
+      "prep_time": "15 minutes", "servings": 4,
+      "instructions": "1. Mash banana in a bowl. 2. Mix in eggs, milk, flour, and sugar until smooth. 3. Melt butter in a pan. 4. Pour batter and cook until bubbles form, then flip. 5. Serve with maple syrup if desired.",
+      "ingredients": [
+        {"name": "banana", "required": true}, {"name": "eggs", "required": true}, {"name": "flour", "required": true}, {"name": "milk", "required": true}, {"name": "sugar", "required": true}, {"name": "butter", "required": true}, {"name": "maple syrup", "required": false}
+      ]
+    },
+    {
+      "id": 6, "name": "Greek Salad", "category": "lunch", "vegetarian": true, "vegan": false,
+      "prep_time": "10 minutes", "servings": 2,
+      "instructions": "1. Chop cucumber, tomato, and onion. 2. Toss with olives and feta cheese. 3. Dress with olive oil, lemon juice, and oregano. 4. Serve cold.",
+      "ingredients": [
+        {"name": "cucumber", "required": true}, {"name": "tomato", "required": true}, {"name": "feta cheese", "required": true}, {"name": "olive oil", "required": true}, {"name": "lemon juice", "required": true}, {"name": "dried oregano", "required": false}, {"name": "olives", "required": false}, {"name": "onion", "required": false}
+      ]
+    },
+    {
+      "id": 7, "name": "Vegetable Soup", "category": "lunch", "vegetarian": true, "vegan": true,
+      "prep_time": "35 minutes", "servings": 6,
+      "instructions": "1. Dice onion, carrot, and celery. 2. Sauté in olive oil until soft. 3. Add minced garlic. 4. Add broth, canned tomatoes, and diced potatoes. 5. Simmer 20 minutes. 6. Season with salt and pepper.",
+      "ingredients": [
+        {"name": "carrot", "required": true}, {"name": "celery", "required": true}, {"name": "onion", "required": true}, {"name": "garlic", "required": true}, {"name": "canned tomatoes", "required": true}, {"name": "vegetable broth", "required": true}, {"name": "olive oil", "required": true}, {"name": "potato", "required": false}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}
+      ]
+    },
+    {
+      "id": 8, "name": "Grilled Cheese Sandwich", "category": "lunch", "vegetarian": true, "vegan": false,
+      "prep_time": "10 minutes", "servings": 1,
+      "instructions": "1. Butter one side of each bread slice. 2. Place cheese between bread, buttered sides out. 3. Cook in a pan over medium heat until golden brown on both sides and cheese is melted.",
+      "ingredients": [
+        {"name": "bread", "required": true}, {"name": "cheese", "required": true}, {"name": "butter", "required": true}
+      ]
+    },
+    {
+      "id": 9, "name": "Baked Chicken with Vegetables", "category": "dinner", "vegetarian": false, "vegan": false,
+      "prep_time": "50 minutes", "servings": 4,
+      "instructions": "1. Preheat oven to 400°F. 2. Chop potatoes, carrots, and onion. 3. Toss vegetables with olive oil, garlic, salt, and pepper. 4. Place chicken thighs on top. 5. Bake 40 minutes until chicken is cooked through. 6. Sprinkle with thyme if desired.",
+      "ingredients": [
+        {"name": "chicken thighs", "required": true}, {"name": "potato", "required": true}, {"name": "carrot", "required": true}, {"name": "onion", "required": true}, {"name": "olive oil", "required": true}, {"name": "garlic", "required": true}, {"name": "dried thyme", "required": false}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}
+      ]
+    },
+    {
+      "id": 10, "name": "Chocolate Chip Cookies", "category": "dessert", "vegetarian": true, "vegan": false,
+      "prep_time": "30 minutes", "servings": 24,
+      "instructions": "1. Preheat oven to 350°F. 2. Cream butter and sugars. 3. Add eggs and vanilla. 4. Mix in flour, baking soda, and salt. 5. Fold in chocolate chips. 6. Drop spoonfuls on baking sheet. 7. Bake 10-12 minutes.",
+      "ingredients": [
+        {"name": "flour", "required": true}, {"name": "butter", "required": true}, {"name": "sugar", "required": true}, {"name": "brown sugar", "required": true}, {"name": "eggs", "required": true}, {"name": "vanilla extract", "required": true}, {"name": "baking soda", "required": true}, {"name": "chocolate chips", "required": true}, {"name": "salt", "required": true}
+      ]
+    },
+    {
+      "id": 11, "name": "Black Bean Tacos", "category": "dinner", "vegetarian": true, "vegan": true,
+      "prep_time": "15 minutes", "servings": 4,
+      "instructions": "1. Sauté diced onion and garlic in olive oil. 2. Add black beans and cumin, mash slightly. 3. Warm tortillas. 4. Fill with bean mixture. 5. Top with diced avocado, lime juice, and cilantro if desired.",
+      "ingredients": [
+        {"name": "black beans", "required": true}, {"name": "corn tortillas", "required": true}, {"name": "onion", "required": true}, {"name": "garlic", "required": true}, {"name": "cumin", "required": true}, {"name": "olive oil", "required": true}, {"name": "avocado", "required": false}, {"name": "lime juice", "required": false}, {"name": "cilantro", "required": false}
+      ]
+    },
+    {
+      "id": 12, "name": "Caprese Salad", "category": "appetizer", "vegetarian": true, "vegan": false,
+      "prep_time": "5 minutes", "servings": 2,
+      "instructions": "1. Slice mozzarella and tomato. 2. Arrange alternating on a plate. 3. Tuck basil leaves in between. 4. Drizzle with olive oil and balsamic vinegar. 5. Season with salt and pepper.",
+      "ingredients": [
+        {"name": "mozzarella", "required": true}, {"name": "tomato", "required": true}, {"name": "fresh basil", "required": true}, {"name": "olive oil", "required": true}, {"name": "balsamic vinegar", "required": false}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}
+      ]
+    },
+    {
+      "id": 13, "name": "Fried Rice", "category": "dinner", "vegetarian": true, "vegan": true,
+      "prep_time": "15 minutes", "servings": 4,
+      "instructions": "1. Heat oil in a wok or large pan. 2. Sauté garlic and diced onion. 3. Add cold rice and stir fry. 4. Add soy sauce, peas, and diced carrots. 5. Push rice aside and scramble eggs if using. 6. Mix everything together.",
+      "ingredients": [
+        {"name": "rice", "required": true}, {"name": "vegetable oil", "required": true}, {"name": "soy sauce", "required": true}, {"name": "garlic", "required": true}, {"name": "frozen peas", "required": false}, {"name": "carrot", "required": false}, {"name": "eggs", "required": false}, {"name": "onion", "required": false}
+      ]
+    },
+    {
+      "id": 14, "name": "Overnight Oats", "category": "breakfast", "vegetarian": true, "vegan": true,
+      "prep_time": "5 minutes + overnight", "servings": 1,
+      "instructions": "1. Combine oats, milk, and honey in a jar. 2. Stir well. 3. Add sliced banana and cinnamon if desired. 4. Refrigerate overnight. 5. Top with berries in the morning.",
+      "ingredients": [
+        {"name": "rolled oats", "required": true}, {"name": "milk", "required": true}, {"name": "honey", "required": true}, {"name": "banana", "required": false}, {"name": "cinnamon", "required": false}, {"name": "berries", "required": false}
+      ]
+    },
+    {
+      "id": 15, "name": "Spaghetti Bolognese", "category": "dinner", "vegetarian": false, "vegan": false,
+      "prep_time": "35 minutes", "servings": 4,
+      "instructions": "1. Cook spaghetti per package directions. 2. Sauté diced onion, garlic, carrot, and celery in olive oil. 3. Add ground beef and brown. 4. Add canned tomatoes, salt, and pepper. Simmer 20 minutes. 5. Serve sauce over spaghetti.",
+      "ingredients": [
+        {"name": "spaghetti", "required": true}, {"name": "ground beef", "required": true}, {"name": "canned tomatoes", "required": true}, {"name": "onion", "required": true}, {"name": "garlic", "required": true}, {"name": "olive oil", "required": true}, {"name": "carrot", "required": false}, {"name": "celery", "required": false}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}
+      ]
+    },
+    {
+      "id": 16, "name": "Simple Green Smoothie", "category": "breakfast", "vegetarian": true, "vegan": true,
+      "prep_time": "5 minutes", "servings": 1,
+      "instructions": "1. Add spinach, banana, and milk to a blender. 2. Add honey and peanut butter if desired. 3. Blend until smooth. 4. Serve immediately.",
+      "ingredients": [
+        {"name": "spinach", "required": true}, {"name": "banana", "required": true}, {"name": "milk", "required": true}, {"name": "honey", "required": false}, {"name": "peanut butter", "required": false}
+      ]
+    },
+    {
+      "id": 17, "name": "Baked Salmon with Lemon", "category": "dinner", "vegetarian": false, "vegan": false,
+      "prep_time": "25 minutes", "servings": 2,
+      "instructions": "1. Preheat oven to 375°F. 2. Place salmon on a baking sheet. 3. Mix olive oil, lemon juice, minced garlic, salt, and pepper. 4. Pour over salmon. 5. Sprinkle dill if desired. 6. Bake 15-20 minutes.",
+      "ingredients": [
+        {"name": "salmon fillet", "required": true}, {"name": "lemon juice", "required": true}, {"name": "olive oil", "required": true}, {"name": "garlic", "required": true}, {"name": "dill", "required": false}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}
+      ]
+    },
+    {
+      "id": 18, "name": "Hummus", "category": "appetizer", "vegetarian": true, "vegan": true,
+      "prep_time": "10 minutes", "servings": 6,
+      "instructions": "1. Drain chickpeas. 2. Blend chickpeas, tahini, lemon juice, garlic, and olive oil in a food processor. 3. Add cumin and salt to taste. 4. Drizzle with olive oil before serving.",
+      "ingredients": [
+        {"name": "chickpeas", "required": true}, {"name": "tahini", "required": true}, {"name": "lemon juice", "required": true}, {"name": "garlic", "required": true}, {"name": "olive oil", "required": true}, {"name": "cumin", "required": false}, {"name": "salt", "required": true}
+      ]
+    },
+    {
+      "id": 19, "name": "Vegetable Curry", "category": "dinner", "vegetarian": true, "vegan": true,
+      "prep_time": "35 minutes", "servings": 4,
+      "instructions": "1. Cook rice. 2. Sauté diced onion and garlic in oil. 3. Add curry powder and cook 1 minute. 4. Add diced potatoes, carrots, and coconut milk. 5. Simmer 20 minutes. 6. Add spinach if desired. 7. Season with salt. 8. Serve over rice.",
+      "ingredients": [
+        {"name": "coconut milk", "required": true}, {"name": "curry powder", "required": true}, {"name": "potato", "required": true}, {"name": "carrot", "required": true}, {"name": "onion", "required": true}, {"name": "garlic", "required": true}, {"name": "vegetable oil", "required": true}, {"name": "rice", "required": true}, {"name": "spinach", "required": false}, {"name": "salt", "required": true}
+      ]
+    },
+    {
+      "id": 20, "name": "French Toast", "category": "breakfast", "vegetarian": true, "vegan": false,
+      "prep_time": "15 minutes", "servings": 2,
+      "instructions": "1. Whisk eggs, milk, cinnamon, and vanilla. 2. Dip bread slices in egg mixture. 3. Melt butter in a pan. 4. Cook bread until golden on both sides. 5. Serve with maple syrup.",
+      "ingredients": [
+        {"name": "bread", "required": true}, {"name": "eggs", "required": true}, {"name": "milk", "required": true}, {"name": "cinnamon", "required": true}, {"name": "butter", "required": true}, {"name": "maple syrup", "required": false}, {"name": "vanilla extract", "required": false}
+      ]
+    },
+    {
+      "id": 21, "name": "Tuna Salad Sandwich", "category": "lunch", "vegetarian": false, "vegan": false,
+      "prep_time": "10 minutes", "servings": 2,
+      "instructions": "1. Drain tuna. 2. Mix with mayonnaise, diced celery and onion. 3. Add lemon juice, salt, and pepper. 4. Serve on bread.",
+      "ingredients": [
+        {"name": "canned tuna", "required": true}, {"name": "mayonnaise", "required": true}, {"name": "bread", "required": true}, {"name": "celery", "required": false}, {"name": "onion", "required": false}, {"name": "lemon juice", "required": false}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}
+      ]
+    },
+    {
+      "id": 22, "name": "Roasted Vegetable Pasta", "category": "dinner", "vegetarian": true, "vegan": true,
+      "prep_time": "30 minutes", "servings": 4,
+      "instructions": "1. Preheat oven to 425°F. 2. Chop vegetables. 3. Toss with olive oil, garlic, salt, and pepper. 4. Roast 20 minutes. 5. Cook pasta. 6. Toss roasted vegetables with pasta.",
+      "ingredients": [
+        {"name": "pasta", "required": true}, {"name": "bell pepper", "required": true}, {"name": "zucchini", "required": true}, {"name": "olive oil", "required": true}, {"name": "garlic", "required": true}, {"name": "cherry tomatoes", "required": false}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}
+      ]
+    },
+    {
+      "id": 23, "name": "Egg Salad", "category": "lunch", "vegetarian": true, "vegan": false,
+      "prep_time": "15 minutes", "servings": 2,
+      "instructions": "1. Hard boil eggs (10 minutes). 2. Cool, peel, and chop. 3. Mix with mayonnaise, mustard, and diced celery. 4. Season with salt and pepper. 5. Serve on bread or lettuce.",
+      "ingredients": [
+        {"name": "eggs", "required": true}, {"name": "mayonnaise", "required": true}, {"name": "mustard", "required": true}, {"name": "celery", "required": false}, {"name": "bread", "required": false}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}
+      ]
+    },
+    {
+      "id": 24, "name": "Minestrone Soup", "category": "lunch", "vegetarian": true, "vegan": true,
+      "prep_time": "35 minutes", "servings": 6,
+      "instructions": "1. Sauté onion, garlic, carrot, and celery in olive oil. 2. Add broth, tomatoes, and beans. 3. Add pasta and diced zucchini. 4. Simmer 20 minutes. 5. Season with salt and pepper.",
+      "ingredients": [
+        {"name": "vegetable broth", "required": true}, {"name": "canned tomatoes", "required": true}, {"name": "kidney beans", "required": true}, {"name": "pasta", "required": true}, {"name": "carrot", "required": true}, {"name": "celery", "required": true}, {"name": "onion", "required": true}, {"name": "garlic", "required": true}, {"name": "olive oil", "required": true}, {"name": "zucchini", "required": false}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}
+      ]
+    },
+    {
+      "id": 25, "name": "Avocado Toast", "category": "breakfast", "vegetarian": true, "vegan": true,
+      "prep_time": "5 minutes", "servings": 1,
+      "instructions": "1. Toast bread. 2. Mash avocado with lime juice, salt, and pepper. 3. Spread on toast. 4. Top with halved cherry tomatoes and red pepper flakes if desired.",
+      "ingredients": [
+        {"name": "bread", "required": true}, {"name": "avocado", "required": true}, {"name": "lime juice", "required": true}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}, {"name": "cherry tomatoes", "required": false}, {"name": "red pepper flakes", "required": false}
+      ]
+    },
+    {
+      "id": 26, "name": "Beef Tacos", "category": "dinner", "vegetarian": false, "vegan": false,
+      "prep_time": "20 minutes", "servings": 4,
+      "instructions": "1. Cook ground beef with diced onion and garlic. 2. Add chili powder and cumin. 3. Warm tortillas. 4. Fill with beef mixture. 5. Top with diced tomato, lettuce, and cheese if desired.",
+      "ingredients": [
+        {"name": "ground beef", "required": true}, {"name": "corn tortillas", "required": true}, {"name": "onion", "required": true}, {"name": "garlic", "required": true}, {"name": "chili powder", "required": true}, {"name": "cumin", "required": true}, {"name": "tomato", "required": false}, {"name": "lettuce", "required": false}, {"name": "cheese", "required": false}, {"name": "olive oil", "required": true}
+      ]
+    },
+    {
+      "id": 27, "name": "Mushroom Risotto", "category": "dinner", "vegetarian": true, "vegan": false,
+      "prep_time": "40 minutes", "servings": 4,
+      "instructions": "1. Sauté diced onion and garlic in butter. 2. Add sliced mushrooms and cook. 3. Add rice and stir 1 minute. 4. Add wine if using. 5. Gradually add warm broth, stirring continuously. 6. Cook until rice is creamy. 7. Stir in parmesan if desired.",
+      "ingredients": [
+        {"name": "arborio rice", "required": true}, {"name": "mushrooms", "required": true}, {"name": "onion", "required": true}, {"name": "garlic", "required": true}, {"name": "vegetable broth", "required": true}, {"name": "butter", "required": true}, {"name": "parmesan cheese", "required": false}, {"name": "white wine", "required": false}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}
+      ]
+    },
+    {
+      "id": 28, "name": "Fruit Salad", "category": "dessert", "vegetarian": true, "vegan": true,
+      "prep_time": "10 minutes", "servings": 4,
+      "instructions": "1. Chop all fruits into bite-sized pieces. 2. Mix together in a bowl. 3. Drizzle with honey and lime juice if desired. 4. Serve cold.",
+      "ingredients": [
+        {"name": "banana", "required": true}, {"name": "apple", "required": true}, {"name": "orange", "required": true}, {"name": "berries", "required": false}, {"name": "honey", "required": false}, {"name": "lime juice", "required": false}
+      ]
+    },
+    {
+      "id": 29, "name": "Lentil Soup", "category": "lunch", "vegetarian": true, "vegan": true,
+      "prep_time": "35 minutes", "servings": 6,
+      "instructions": "1. Sauté onion, garlic, carrot, and celery in olive oil. 2. Add lentils, broth, and tomatoes. 3. Add cumin if desired. 4. Simmer 25 minutes. 5. Season with salt and pepper.",
+      "ingredients": [
+        {"name": "lentils", "required": true}, {"name": "carrot", "required": true}, {"name": "celery", "required": true}, {"name": "onion", "required": true}, {"name": "garlic", "required": true}, {"name": "vegetable broth", "required": true}, {"name": "olive oil", "required": true}, {"name": "canned tomatoes", "required": false}, {"name": "cumin", "required": false}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}
+      ]
+    },
+    {
+      "id": 30, "name": "Pasta Alfredo", "category": "dinner", "vegetarian": true, "vegan": false,
+      "prep_time": "20 minutes", "servings": 4,
+      "instructions": "1. Cook pasta. 2. Melt butter in a pan and sauté garlic. 3. Add heavy cream and simmer. 4. Stir in parmesan until melted. 5. Toss with pasta. 6. Season with salt and pepper.",
+      "ingredients": [
+        {"name": "pasta", "required": true}, {"name": "butter", "required": true}, {"name": "heavy cream", "required": true}, {"name": "parmesan cheese", "required": true}, {"name": "garlic", "required": true}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}
+      ]
+    },
+    {
+      "id": 31, "name": "Stuffed Bell Peppers", "category": "dinner", "vegetarian": false, "vegan": false,
+      "prep_time": "45 minutes", "servings": 4,
+      "instructions": "1. Preheat oven to 375°F. 2. Cut tops off bell peppers and remove seeds. 3. Cook rice. 4. Brown beef with onion and garlic. 5. Mix beef, rice, and tomatoes. 6. Stuff peppers. 7. Top with cheese if desired. 8. Bake 25 minutes.",
+      "ingredients": [
+        {"name": "bell pepper", "required": true}, {"name": "ground beef", "required": true}, {"name": "rice", "required": true}, {"name": "canned tomatoes", "required": true}, {"name": "onion", "required": true}, {"name": "garlic", "required": true}, {"name": "cheese", "required": false}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}
+      ]
+    },
+    {
+      "id": 32, "name": "Caesar Salad", "category": "lunch", "vegetarian": true, "vegan": false,
+      "prep_time": "10 minutes", "servings": 2,
+      "instructions": "1. Wash and chop romaine lettuce. 2. Make dressing: mix lemon juice, olive oil, minced garlic, and anchovy paste. 3. Toss lettuce with dressing. 4. Top with parmesan and croutons.",
+      "ingredients": [
+        {"name": "romaine lettuce", "required": true}, {"name": "parmesan cheese", "required": true}, {"name": "croutons", "required": true}, {"name": "lemon juice", "required": true}, {"name": "olive oil", "required": true}, {"name": "garlic", "required": true}, {"name": "anchovy paste", "required": false}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}
+      ]
+    },
+    {
+      "id": 33, "name": "Chicken Noodle Soup", "category": "lunch", "vegetarian": false, "vegan": false,
+      "prep_time": "30 minutes", "servings": 6,
+      "instructions": "1. Sauté onion, garlic, carrot, and celery in olive oil. 2. Add broth and bring to boil. 3. Add noodles and chicken. 4. Simmer until chicken is cooked and noodles are tender. 5. Shred chicken. 6. Season with salt and pepper.",
+      "ingredients": [
+        {"name": "chicken breast", "required": true}, {"name": "chicken broth", "required": true}, {"name": "egg noodles", "required": true}, {"name": "carrot", "required": true}, {"name": "celery", "required": true}, {"name": "onion", "required": true}, {"name": "garlic", "required": true}, {"name": "olive oil", "required": true}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}
+      ]
+    },
+    {
+      "id": 34, "name": "Three Bean Chili", "category": "dinner", "vegetarian": true, "vegan": true,
+      "prep_time": "30 minutes", "servings": 6,
+      "instructions": "1. Sauté diced onion, garlic, and bell pepper in olive oil. 2. Add chili powder and cumin. 3. Add tomatoes and beans. 4. Simmer 20 minutes. 5. Season with salt and pepper.",
+      "ingredients": [
+        {"name": "kidney beans", "required": true}, {"name": "black beans", "required": true}, {"name": "canned tomatoes", "required": true}, {"name": "onion", "required": true}, {"name": "garlic", "required": true}, {"name": "chili powder", "required": true}, {"name": "cumin", "required": true}, {"name": "olive oil", "required": true}, {"name": "bell pepper", "required": false}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}
+      ]
+    },
+    {
+      "id": 35, "name": "BLT Sandwich", "category": "lunch", "vegetarian": false, "vegan": false,
+      "prep_time": "10 minutes", "servings": 2,
+      "instructions": "1. Cook bacon until crispy. 2. Toast bread. 3. Spread mayonnaise on bread. 4. Layer lettuce, tomato, and bacon. 5. Serve immediately.",
+      "ingredients": [
+        {"name": "bacon", "required": true}, {"name": "lettuce", "required": true}, {"name": "tomato", "required": true}, {"name": "bread", "required": true}, {"name": "mayonnaise", "required": true}
+      ]
+    },
+    {
+      "id": 36, "name": "Vegetable Stir Fry with Tofu", "category": "dinner", "vegetarian": true, "vegan": true,
+      "prep_time": "25 minutes", "servings": 4,
+      "instructions": "1. Press and cube tofu. 2. Heat oil in a wok. 3. Cook tofu until golden. 4. Add garlic, ginger, and vegetables. 5. Add soy sauce and stir fry 5 minutes. 6. Serve over rice.",
+      "ingredients": [
+        {"name": "tofu", "required": true}, {"name": "broccoli", "required": true}, {"name": "bell pepper", "required": true}, {"name": "carrot", "required": true}, {"name": "soy sauce", "required": true}, {"name": "vegetable oil", "required": true}, {"name": "garlic", "required": true}, {"name": "ginger", "required": false}, {"name": "rice", "required": true}
+      ]
+    },
+    {
+      "id": 37, "name": "Apple Crumble", "category": "dessert", "vegetarian": true, "vegan": false,
+      "prep_time": "45 minutes", "servings": 6,
+      "instructions": "1. Preheat oven to 375°F. 2. Peel and slice apples. 3. Mix with cinnamon. 4. In a separate bowl, mix flour, butter, brown sugar, and oats. 5. Top apples with crumble mixture. 6. Bake 30-35 minutes. 7. Serve with ice cream if desired.",
+      "ingredients": [
+        {"name": "apple", "required": true}, {"name": "flour", "required": true}, {"name": "butter", "required": true}, {"name": "brown sugar", "required": true}, {"name": "cinnamon", "required": true}, {"name": "rolled oats", "required": false}, {"name": "vanilla ice cream", "required": false}
+      ]
+    },
+    {
+      "id": 38, "name": "Shakshuka", "category": "breakfast", "vegetarian": true, "vegan": false,
+      "prep_time": "20 minutes", "servings": 4,
+      "instructions": "1. Sauté onion, garlic, and bell pepper in olive oil. 2. Add cumin, paprika, and canned tomatoes. 3. Simmer 10 minutes. 4. Make wells and crack eggs into sauce. 5. Cover and cook until eggs set. 6. Top with feta if desired. 7. Serve with bread.",
+      "ingredients": [
+        {"name": "eggs", "required": true}, {"name": "canned tomatoes", "required": true}, {"name": "onion", "required": true}, {"name": "garlic", "required": true}, {"name": "olive oil", "required": true}, {"name": "cumin", "required": true}, {"name": "paprika", "required": true}, {"name": "bell pepper", "required": false}, {"name": "feta cheese", "required": false}, {"name": "bread", "required": false}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}
+      ]
+    },
+    {
+      "id": 39, "name": "Pesto Pasta", "category": "dinner", "vegetarian": true, "vegan": true,
+      "prep_time": "15 minutes", "servings": 4,
+      "instructions": "1. Cook pasta. 2. Blend basil, olive oil, garlic, pine nuts, and nutritional yeast to make pesto. 3. Toss with pasta. 4. Season with salt.",
+      "ingredients": [
+        {"name": "pasta", "required": true}, {"name": "fresh basil", "required": true}, {"name": "olive oil", "required": true}, {"name": "garlic", "required": true}, {"name": "pine nuts", "required": false}, {"name": "nutritional yeast", "required": false}, {"name": "salt", "required": true}
+      ]
+    },
+    {
+      "id": 40, "name": "Potato Salad", "category": "lunch", "vegetarian": true, "vegan": false,
+      "prep_time": "25 minutes", "servings": 6,
+      "instructions": "1. Boil potatoes until tender. 2. Hard boil eggs. 3. Dice potatoes and eggs. 4. Mix with mayonnaise, mustard, diced celery, and onion. 5. Season with salt, pepper, and paprika.",
+      "ingredients": [
+        {"name": "potato", "required": true}, {"name": "mayonnaise", "required": true}, {"name": "mustard", "required": true}, {"name": "eggs", "required": true}, {"name": "celery", "required": false}, {"name": "onion", "required": false}, {"name": "paprika", "required": false}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}
+      ]
+    },
+    {
+      "id": 41, "name": "Teriyaki Chicken", "category": "dinner", "vegetarian": false, "vegan": false,
+      "prep_time": "20 minutes", "servings": 4,
+      "instructions": "1. Mix soy sauce, brown sugar, garlic, and ginger for sauce. 2. Cook chicken in oil until golden. 3. Add sauce and simmer until thickened. 4. Serve over rice.",
+      "ingredients": [
+        {"name": "chicken breast", "required": true}, {"name": "soy sauce", "required": true}, {"name": "brown sugar", "required": true}, {"name": "garlic", "required": true}, {"name": "ginger", "required": false}, {"name": "rice", "required": true}, {"name": "vegetable oil", "required": true}
+      ]
+    },
+    {
+      "id": 42, "name": "Chickpea Curry", "category": "dinner", "vegetarian": true, "vegan": true,
+      "prep_time": "25 minutes", "servings": 4,
+      "instructions": "1. Sauté onion and garlic in olive oil. 2. Add curry powder and cook 1 minute. 3. Add chickpeas, coconut milk, and tomatoes. 4. Simmer 15 minutes. 5. Season with salt. 6. Serve over rice.",
+      "ingredients": [
+        {"name": "chickpeas", "required": true}, {"name": "coconut milk", "required": true}, {"name": "onion", "required": true}, {"name": "garlic", "required": true}, {"name": "curry powder", "required": true}, {"name": "olive oil", "required": true}, {"name": "canned tomatoes", "required": false}, {"name": "rice", "required": true}, {"name": "salt", "required": true}
+      ]
+    },
+    {
+      "id": 43, "name": "Tomato Bruschetta", "category": "appetizer", "vegetarian": true, "vegan": true,
+      "prep_time": "10 minutes", "servings": 4,
+      "instructions": "1. Dice tomatoes and mix with olive oil, minced garlic, and basil. 2. Toast bread slices. 3. Rub with garlic. 4. Top with tomato mixture. 5. Drizzle with balsamic vinegar if desired.",
+      "ingredients": [
+        {"name": "bread", "required": true}, {"name": "tomato", "required": true}, {"name": "garlic", "required": true}, {"name": "olive oil", "required": true}, {"name": "fresh basil", "required": false}, {"name": "balsamic vinegar", "required": false}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}
+      ]
+    },
+    {
+      "id": 44, "name": "Zucchini Noodles with Marinara", "category": "dinner", "vegetarian": true, "vegan": true,
+      "prep_time": "20 minutes", "servings": 2,
+      "instructions": "1. Spiralize zucchini into noodles. 2. Sauté onion and garlic in olive oil. 3. Add canned tomatoes, salt, and pepper. Simmer 10 minutes. 4. Add zucchini noodles and cook 2 minutes. 5. Garnish with basil.",
+      "ingredients": [
+        {"name": "zucchini", "required": true}, {"name": "canned tomatoes", "required": true}, {"name": "garlic", "required": true}, {"name": "olive oil", "required": true}, {"name": "onion", "required": true}, {"name": "fresh basil", "required": false}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}
+      ]
+    },
+    {
+      "id": 45, "name": "Baked Potato", "category": "lunch", "vegetarian": true, "vegan": true,
+      "prep_time": "60 minutes", "servings": 1,
+      "instructions": "1. Preheat oven to 400°F. 2. Scrub potato and pierce with fork. 3. Rub with olive oil and salt. 4. Bake 45-60 minutes until tender. 5. Top with butter, cheese, sour cream, or chives if desired.",
+      "ingredients": [
+        {"name": "potato", "required": true}, {"name": "olive oil", "required": true}, {"name": "salt", "required": true}, {"name": "cheese", "required": false}, {"name": "sour cream", "required": false}, {"name": "butter", "required": false}, {"name": "chives", "required": false}
+      ]
+    },
+    {
+      "id": 46, "name": "Peanut Butter Banana Smoothie", "category": "breakfast", "vegetarian": true, "vegan": true,
+      "prep_time": "5 minutes", "servings": 1,
+      "instructions": "1. Add banana, peanut butter, and milk to blender. 2. Add honey and cinnamon if desired. 3. Blend until smooth. 4. Serve immediately.",
+      "ingredients": [
+        {"name": "banana", "required": true}, {"name": "peanut butter", "required": true}, {"name": "milk", "required": true}, {"name": "honey", "required": false}, {"name": "cinnamon", "required": false}
+      ]
+    },
+    {
+      "id": 47, "name": "Margherita Pizza", "category": "dinner", "vegetarian": true, "vegan": false,
+      "prep_time": "25 minutes", "servings": 4,
+      "instructions": "1. Preheat oven to 475°F. 2. Roll out pizza dough. 3. Spread crushed tomatoes mixed with garlic and olive oil. 4. Top with sliced mozzarella. 5. Bake 10-12 minutes. 6. Top with fresh basil.",
+      "ingredients": [
+        {"name": "pizza dough", "required": true}, {"name": "mozzarella", "required": true}, {"name": "canned tomatoes", "required": true}, {"name": "fresh basil", "required": true}, {"name": "olive oil", "required": true}, {"name": "garlic", "required": true}, {"name": "salt", "required": true}
+      ]
+    },
+    {
+      "id": 48, "name": "Rice and Beans", "category": "dinner", "vegetarian": true, "vegan": true,
+      "prep_time": "25 minutes", "servings": 4,
+      "instructions": "1. Cook rice. 2. Sauté onion and garlic in olive oil. 3. Add black beans and cumin. 4. Simmer 10 minutes. 5. Serve beans over rice. 6. Garnish with lime juice and cilantro if desired.",
+      "ingredients": [
+        {"name": "rice", "required": true}, {"name": "black beans", "required": true}, {"name": "onion", "required": true}, {"name": "garlic", "required": true}, {"name": "olive oil", "required": true}, {"name": "cumin", "required": true}, {"name": "lime juice", "required": false}, {"name": "cilantro", "required": false}, {"name": "salt", "required": true}
+      ]
+    },
+    {
+      "id": 49, "name": "Frittata", "category": "breakfast", "vegetarian": true, "vegan": false,
+      "prep_time": "15 minutes", "servings": 4,
+      "instructions": "1. Whisk eggs with milk, salt, and pepper. 2. Sauté diced onion and bell pepper in olive oil. 3. Add spinach if using. 4. Pour egg mixture over vegetables. 5. Top with cheese. 6. Cook until set, then broil to brown top.",
+      "ingredients": [
+        {"name": "eggs", "required": true}, {"name": "milk", "required": true}, {"name": "bell pepper", "required": true}, {"name": "onion", "required": true}, {"name": "cheese", "required": false}, {"name": "spinach", "required": false}, {"name": "olive oil", "required": true}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}
+      ]
+    },
+    {
+      "id": 50, "name": "Cucumber Sandwiches", "category": "lunch", "vegetarian": true, "vegan": false,
+      "prep_time": "10 minutes", "servings": 2,
+      "instructions": "1. Spread cream cheese on bread. 2. Slice cucumber thinly. 3. Layer cucumber on cream cheese. 4. Sprinkle with dill, salt, and pepper. 5. Top with second slice of bread.",
+      "ingredients": [
+        {"name": "bread", "required": true}, {"name": "cucumber", "required": true}, {"name": "cream cheese", "required": true}, {"name": "dill", "required": false}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}
+      ]
+    },
+    {
+      "id": 51, "name": "Sweet Potato Fries", "category": "appetizer", "vegetarian": true, "vegan": true,
+      "prep_time": "35 minutes", "servings": 4,
+      "instructions": "1. Preheat oven to 425°F. 2. Cut sweet potatoes into fries. 3. Toss with olive oil, paprika, garlic powder, salt, and pepper. 4. Spread on baking sheet. 5. Bake 20-25 minutes, flipping halfway.",
+      "ingredients": [
+        {"name": "sweet potato", "required": true}, {"name": "olive oil", "required": true}, {"name": "paprika", "required": true}, {"name": "garlic powder", "required": false}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}
+      ]
+    },
+    {
+      "id": 52, "name": "Pancakes", "category": "breakfast", "vegetarian": true, "vegan": false,
+      "prep_time": "15 minutes", "servings": 4,
+      "instructions": "1. Mix flour, sugar, baking powder, and salt. 2. In another bowl, whisk milk, eggs, and melted butter. 3. Combine wet and dry ingredients. 4. Cook batter on a greased pan. 5. Flip when bubbles form. 6. Serve with maple syrup.",
+      "ingredients": [
+        {"name": "flour", "required": true}, {"name": "milk", "required": true}, {"name": "eggs", "required": true}, {"name": "sugar", "required": true}, {"name": "butter", "required": true}, {"name": "baking powder", "required": true}, {"name": "salt", "required": true}, {"name": "maple syrup", "required": false}
+      ]
+    },
+    {
+      "id": 53, "name": "Garlic Bread", "category": "appetizer", "vegetarian": true, "vegan": true,
+      "prep_time": "15 minutes", "servings": 4,
+      "instructions": "1. Preheat oven to 375°F. 2. Mix softened butter with minced garlic and parsley. 3. Spread on sliced bread. 4. Bake 10 minutes until golden.",
+      "ingredients": [
+        {"name": "bread", "required": true}, {"name": "butter", "required": true}, {"name": "garlic", "required": true}, {"name": "parsley", "required": false}, {"name": "salt", "required": true}
+      ]
+    },
+    {
+      "id": 54, "name": "Creamy Tomato Soup", "category": "lunch", "vegetarian": true, "vegan": false,
+      "prep_time": "25 minutes", "servings": 4,
+      "instructions": "1. Sauté onion and garlic in butter. 2. Add tomatoes and broth. 3. Simmer 15 minutes. 4. Blend until smooth. 5. Stir in heavy cream. 6. Season with salt and pepper.",
+      "ingredients": [
+        {"name": "canned tomatoes", "required": true}, {"name": "onion", "required": true}, {"name": "garlic", "required": true}, {"name": "heavy cream", "required": true}, {"name": "vegetable broth", "required": true}, {"name": "butter", "required": true}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}
+      ]
+    },
+    {
+      "id": 55, "name": "Chicken Wrap", "category": "lunch", "vegetarian": false, "vegan": false,
+      "prep_time": "15 minutes", "servings": 2,
+      "instructions": "1. Season chicken with salt and pepper. 2. Cook in olive oil until done. 3. Slice chicken. 4. Lay tortilla flat and spread mayonnaise. 5. Add lettuce, tomato, and chicken. 6. Roll up tightly and slice.",
+      "ingredients": [
+        {"name": "chicken breast", "required": true}, {"name": "tortilla", "required": true}, {"name": "lettuce", "required": true}, {"name": "tomato", "required": true}, {"name": "mayonnaise", "required": true}, {"name": "olive oil", "required": true}, {"name": "salt", "required": true}, {"name": "pepper", "required": true}
+      ]
+    }
+  ]
+}
